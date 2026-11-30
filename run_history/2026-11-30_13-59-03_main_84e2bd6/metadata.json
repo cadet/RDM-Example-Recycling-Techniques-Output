@@ -1,0 +1,14 @@
+{
+  "output_repo_commit_message": "Run large optimizations; ",
+  "output_repo_branch": "2026-11-30_13-59-03_main_84e2bd6",
+  "output_repo_commit_hash": "6962a825c75e89cb4350553f0574e3675ac2d67e",
+  "project_repo_branch": "main",
+  "project_repo_commit_hash": "84e2bd62af6acc78afc42e219f319e19c0850494",
+  "project_repo_directory_name": "RDM-Example-Recycling-Techniques",
+  "project_repo_remotes": [
+    "git@github.com:cadet/RDM-Example-Recycling-Techniques.git"
+  ],
+  "python_sys_args": "['main.py']",
+  "tags": "",
+  "options_hash": "f5ywb884bh4krchb69pytjjbzrranvww"
+}
